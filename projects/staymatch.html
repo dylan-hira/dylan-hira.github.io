@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StayMatch | Dylan Hira</title><meta name="description" content="An accommodation research workflow combining property filters, TF-IDF retrieval, a local generative LLM, and inspectable guest-review evidence."><meta name="theme-color" content="#f7f5ef">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Dylan Hira"><meta property="og:title" content="StayMatch | Dylan Hira"><meta property="og:description" content="An accommodation research workflow combining property filters, TF-IDF retrieval, a local generative LLM, and inspectable guest-review evidence.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- SITE_URL_START -->
+<link rel="canonical" href="https://dylan-hira.github.io/projects/staymatch.html">
+<meta property="og:url" content="https://dylan-hira.github.io/projects/staymatch.html">
+<meta property="og:image" content="https://dylan-hira.github.io/assets/social-card.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dylan Hira. Analytics for product and business decisions.">
+<meta name="twitter:image" content="https://dylan-hira.github.io/assets/social-card.png">
+<meta name="twitter:image:alt" content="Dylan Hira. Analytics for product and business decisions.">
+<!-- SITE_URL_END -->
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/css/styles.css"><script defer src="../assets/js/main.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="wordmark" href="../index.html" aria-label="Dylan Hira, home">Dylan Hira</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">＋</span></button>
+  <nav id="site-nav" aria-label="Main navigation">
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#projects">Projects</a>
+    <a href="../about.html" >About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="case-hero wrap">
+  <a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+  <p class="eyebrow">Accommodation research · Applied AI</p><h1>StayMatch</h1><p class="case-deck">Property recommendations supported by guest-review evidence.</p>
+  <dl class="case-facts"><div><dt>Focus</dt><dd>Accommodation research</dd></div><div><dt>Methods</dt><dd>Python · pandas · scikit-learn · TF-IDF · local LLM</dd></div><div><dt>Data</dt><dd>Historical NYC property and review data</dd></div></dl>
+</section><div class="wrap case-content"><section class="case-section">
+<h2>Overview</h2>
+<div class="case-prose"><p>Preferences such as quietness, space, and nearby restaurants are often buried in property descriptions and guest reviews. StayMatch brings those details into an accommodation research workflow.</p><p>The application combines structured property filters, text retrieval, and a local generative LLM. Users can inspect the evidence behind a recommendation, save properties, and compare options.</p></div>
+</section>
+<figure class="screenshot">
+  <a class="enlarge" href="../assets/screenshots/staymatch/results.webp" data-enlarge data-caption="" aria-label="Enlarge screenshot: StayMatch local-model recommendation and retrieved alternative with guest-review evidence.">
+    <img src="../assets/screenshots/staymatch/results.webp" alt="StayMatch local-model recommendation and retrieved alternative with guest-review evidence." width="1512" height="1100" loading="lazy" decoding="async">
+    <span class="enlarge-label"><span aria-hidden="true">↗</span> Enlarge</span>
+  </a>
+
+</figure><section class="case-section">
+<h2>Approach</h2>
+<div class="case-prose"><ol class="method-list"><li><h3>Filter properties</h3><p>Budget, capacity, neighborhood, room type, and amenity requirements narrow the candidate properties.</p></li><li><h3>Retrieve relevant passages</h3><p>TF-IDF lexical retrieval and cosine similarity identify descriptions and guest reviews that relate to the user’s preferences.</p></li><li><h3>Generate an explanation</h3><p>A local generative LLM uses the retrieved passages to explain the recommendation. Prompts distinguish host descriptions from guest experiences and ask the model to flag missing, conflicting, or outdated information.</p></li></ol></div>
+</section>
+<figure class="screenshot">
+  <a class="enlarge" href="../assets/screenshots/staymatch/search.webp" data-enlarge data-caption="" aria-label="Enlarge screenshot: StayMatch search with natural-language preferences and structured filters.">
+    <img src="../assets/screenshots/staymatch/search.webp" alt="StayMatch search with natural-language preferences and structured filters." width="1512" height="1100" loading="lazy" decoding="async">
+    <span class="enlarge-label"><span aria-hidden="true">↗</span> Enlarge</span>
+  </a>
+
+</figure><section class="case-section">
+<h2>Results</h2>
+<div class="case-prose"><p>The application connects filtering, retrieval, generation, and evidence inspection in one workflow. Generated recommendations are visibly distinguished from retrieved alternatives, and source references help users check an explanation.</p><p>Saved properties and side-by-side comparisons let users examine practical details and uncertainties before deciding which options to investigate further.</p></div>
+</section>
+<figure class="screenshot">
+  <a class="enlarge" href="../assets/screenshots/staymatch/comparison.webp" data-enlarge data-caption="" aria-label="Enlarge screenshot: StayMatch side-by-side property comparison with evidence and uncertainties.">
+    <img src="../assets/screenshots/staymatch/comparison.webp" alt="StayMatch side-by-side property comparison with evidence and uncertainties." width="1512" height="1100" loading="lazy" decoding="async">
+    <span class="enlarge-label"><span aria-hidden="true">↗</span> Enlarge</span>
+  </a>
+
+</figure><section class="case-section">
+<h2>Limitations</h2>
+<div class="case-prose"><p>The screenshots demonstrate functionality, not measured recommendation accuracy, adoption, or booking conversion. Lexical retrieval depends on the words used in queries and source text, and generated explanations can still be wrong.</p><p>Prices are historical snapshots rather than live booking quotes. Review coverage and freshness vary, and no live booking integration is established.</p></div>
+</section>
+</div><nav class="next-project wrap" aria-label="More projects"><a class="back-link" href="../index.html#projects">← All projects</a><a href="filmslate.html">Next: FilmSlate AI <span aria-hidden="true">→</span></a></nav>
+</main>
+<footer class="site-footer wrap">
+  <a class="wordmark" href="../index.html">Dylan Hira</a>
+  <small>© 2026 Dylan Hira</small>
+  <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+</footer>
+<dialog class="image-dialog" aria-labelledby="image-dialog-title">
+  <div class="dialog-toolbar">
+    <h2 id="image-dialog-title">Screenshot detail</h2>
+    <button class="dialog-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+  </div>
+  <div class="dialog-scroll" tabindex="0" role="region" aria-label="Full-size screenshot. Scroll to inspect.">
+    <p class="dialog-hint">Scroll to inspect the full image, or open the original below.</p>
+    <img alt="">
+    <p class="dialog-caption" hidden></p>
+    <a class="original-link">Open original image</a>
+  </div>
+</dialog>
+</body>
+</html>

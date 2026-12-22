@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBA Injuries &amp; Playing Style | Dylan Hira</title><meta name="description" content="An exploratory Python study connecting injury-log text with NBA pace, shot selection, and season-level reported injury counts."><meta name="theme-color" content="#f7f5ef">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Dylan Hira"><meta property="og:title" content="NBA Injuries &amp; Playing Style | Dylan Hira"><meta property="og:description" content="An exploratory Python study connecting injury-log text with NBA pace, shot selection, and season-level reported injury counts.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- SITE_URL_START -->
+<link rel="canonical" href="https://dylan-hira.github.io/projects/nba-injuries.html">
+<meta property="og:url" content="https://dylan-hira.github.io/projects/nba-injuries.html">
+<meta property="og:image" content="https://dylan-hira.github.io/assets/social-card.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dylan Hira. Analytics for product and business decisions.">
+<meta name="twitter:image" content="https://dylan-hira.github.io/assets/social-card.png">
+<meta name="twitter:image:alt" content="Dylan Hira. Analytics for product and business decisions.">
+<!-- SITE_URL_END -->
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/css/styles.css"><script defer src="../assets/js/main.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="wordmark" href="../index.html" aria-label="Dylan Hira, home">Dylan Hira</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">＋</span></button>
+  <nav id="site-nav" aria-label="Main navigation">
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#projects">Projects</a>
+    <a href="../about.html" >About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="case-hero wrap">
+  <a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+  <p class="eyebrow">Supporting study · Sports analytics</p><h1>NBA injuries and playing style</h1><p class="case-deck">Exploring associations between reported injuries, pace, and shot selection.</p>
+  <dl class="case-facts"><div><dt>Scope</dt><dd>More than two decades, from the 1999–2000 season</dd></div><div><dt>Methods</dt><dd>Python · text preprocessing · aggregation · regression</dd></div><div><dt>Outcome</dt><dd>Season-level reported injury counts</dd></div></dl>
+</section><div class="wrap case-content"><section class="case-section">
+<h2>Overview</h2>
+<div class="case-prose"><p>I analyzed more than two decades of NBA injury records and league-level statistics to explore how recorded injuries relate to playing style. The study connected injury-log text with season-level measures of pace and shot selection.</p></div>
+</section>
+<section class="case-section">
+<h2>Approach</h2>
+<div class="case-prose"><ul class="method-list"><li><h3>Clean injury-log text</h3><p>I excluded illness, personal reasons, and suspensions, then categorized injury entries by body area. Some injury types remained unspecified.</p></li><li><h3>Set the coverage boundary</h3><p>The original source spanned 1951–2023. I excluded records before 1999–2000 because descriptions were less detailed.</p></li><li><h3>Analyze season-level associations</h3><p>I joined reported injury counts to field-goal attempts, pace, three-point attempts, personal fouls, and free-throw attempts per game, then used multiple regression and separate body-area correlation analyses.</p></li></ul></div>
+</section>
+<section class="case-section">
+<h2>Results</h2>
+<div class="case-prose"><p>Multiple regression identified positive associations between total reported injuries, pace, and three-point attempts. Field-goal attempts had a negative association in the reported model.</p><p>Separate body-area correlation analyses reported stronger relationships for ankle injuries and more moderate relationships for knee injuries. Those comparisons were distinct from the regression of total injuries; the study did not validate an ankle-specific predictive model.</p></div>
+</section>
+<section class="case-section">
+<h2>Limitations</h2>
+<div class="case-prose"><div class="method-note"><h3>Counts and coverage</h3><p>Recorded injury counts are not exposure-adjusted injury rates or counts of unique injured players. Reporting changes, season length, participation exposure, repeated records, common time trends, and correlated predictors may influence the associations. The latest season’s source coverage excluded the 2023 playoffs.</p></div><p>Season-level observational analysis cannot establish that a faster style of play causes injuries. Physical load was not measured directly, and possible biomechanical explanations remain interpretations.</p></div>
+</section>
+</div><nav class="next-project wrap" aria-label="More projects"><a class="back-link" href="../index.html#projects">← All projects</a><a href="staymatch.html">Next: StayMatch <span aria-hidden="true">→</span></a></nav>
+</main>
+<footer class="site-footer wrap">
+  <a class="wordmark" href="../index.html">Dylan Hira</a>
+  <small>© 2026 Dylan Hira</small>
+  <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+</footer>
+<dialog class="image-dialog" aria-labelledby="image-dialog-title">
+  <div class="dialog-toolbar">
+    <h2 id="image-dialog-title">Screenshot detail</h2>
+    <button class="dialog-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+  </div>
+  <div class="dialog-scroll" tabindex="0" role="region" aria-label="Full-size screenshot. Scroll to inspect.">
+    <p class="dialog-hint">Scroll to inspect the full image, or open the original below.</p>
+    <img alt="">
+    <p class="dialog-caption" hidden></p>
+    <a class="original-link">Open original image</a>
+  </div>
+</dialog>
+</body>
+</html>

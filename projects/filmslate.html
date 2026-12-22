@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FilmSlate AI | Dylan Hira</title><meta name="description" content="A co-developed film acquisition application connecting historical forecasts, hypothetical acquisition economics, and constrained slate selection."><meta name="theme-color" content="#f7f5ef">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Dylan Hira"><meta property="og:title" content="FilmSlate AI | Dylan Hira"><meta property="og:description" content="A co-developed film acquisition application connecting historical forecasts, hypothetical acquisition economics, and constrained slate selection.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- SITE_URL_START -->
+<link rel="canonical" href="https://dylan-hira.github.io/projects/filmslate.html">
+<meta property="og:url" content="https://dylan-hira.github.io/projects/filmslate.html">
+<meta property="og:image" content="https://dylan-hira.github.io/assets/social-card.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dylan Hira. Analytics for product and business decisions.">
+<meta name="twitter:image" content="https://dylan-hira.github.io/assets/social-card.png">
+<meta name="twitter:image:alt" content="Dylan Hira. Analytics for product and business decisions.">
+<!-- SITE_URL_END -->
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/css/styles.css"><script defer src="../assets/js/main.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="wordmark" href="../index.html" aria-label="Dylan Hira, home">Dylan Hira</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">＋</span></button>
+  <nav id="site-nav" aria-label="Main navigation">
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#projects">Projects</a>
+    <a href="../about.html" >About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="case-hero wrap">
+  <a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+  <p class="eyebrow">Co-developed academic team project</p><h1>FilmSlate AI</h1><p class="case-deck">A decision-support workflow for comparing films and selecting an acquisition slate.</p>
+  <dl class="case-facts"><div><dt>Focus</dt><dd>Film acquisition decision support</dd></div><div><dt>Tools</dt><dd>Python · predictive modeling · optimization · Streamlit</dd></div><div><dt>Context</dt><dd>Historical data · hypothetical acquisition scenarios</dd></div></dl>
+</section><div class="wrap case-content"><section class="case-section">
+<h2>Overview</h2>
+<div class="case-prose"><p>Film distributors balance commercial prospects, awards ambitions, and financial uncertainty within an acquisition budget. I co-developed FilmSlate AI as an academic team project to connect those considerations in a reviewable workflow.</p><p>Users select a festival lineup or upload candidate films, review prediction coverage, set requirements and preferences, and inspect a recommended slate.</p></div>
+</section>
+<figure class="screenshot">
+  <a class="enlarge" href="../assets/screenshots/filmslate/recommended-slate.webp" data-enlarge data-caption="Acquisition costs are hypothetical and exclude marketing and distribution. The displayed mean film-underperformance probability is not a portfolio loss probability." aria-label="Enlarge screenshot: FilmSlate AI recommended film slate with acquisition assumptions and film forecasts.">
+    <img src="../assets/screenshots/filmslate/recommended-slate.webp" alt="FilmSlate AI recommended film slate with acquisition assumptions and film forecasts." width="1512" height="1300" loading="lazy" decoding="async">
+    <span class="enlarge-label"><span aria-hidden="true">↗</span> Enlarge</span>
+  </a>
+  <figcaption>Acquisition costs are hypothetical and exclude marketing and distribution. The displayed mean film-underperformance probability is not a portfolio loss probability.</figcaption>
+</figure><section class="case-section">
+<h2>Approach</h2>
+<div class="case-prose"><ul class="method-list"><li><h3>Check data and model coverage</h3><p>The project integrated approximately 1,850 unique festival films across 2010–2025, including data from TMDB and OMDb/IMDb. Incomplete predictions remain visible before optimization.</p></li><li><h3>Separate requirements from preferences</h3><p>Hard requirements determine feasibility. Preference weights rank feasible slates. The optimizer selects for combined user preferences under constraints; it does not guarantee returns.</p></li><li><h3>Make settings reviewable</h3><p>The acquisition brief assistant translates explicit requirements into settings that a user can review before applying. It operates offline, with no LLM connection or external requests.</p></li></ul></div>
+</section>
+<figure class="screenshot">
+  <a class="enlarge" href="../assets/screenshots/filmslate/festival-selection.webp" data-enlarge data-caption="Historical demonstration. Model overlap and full-corpus text-feature leakage remain; acquisition-time availability of metadata is not verified." aria-label="Enlarge screenshot: FilmSlate AI festival selection, scoring coverage, and incomplete prediction handling.">
+    <img src="../assets/screenshots/filmslate/festival-selection.webp" alt="FilmSlate AI festival selection, scoring coverage, and incomplete prediction handling." width="1512" height="1100" loading="lazy" decoding="async">
+    <span class="enlarge-label"><span aria-hidden="true">↗</span> Enlarge</span>
+  </a>
+  <figcaption>Historical demonstration. Model overlap and full-corpus text-feature leakage remain; acquisition-time availability of metadata is not verified.</figcaption>
+</figure><figure class="screenshot">
+  <a class="enlarge" href="../assets/screenshots/filmslate/acquisition-brief.webp" data-enlarge data-caption="" aria-label="Enlarge screenshot: FilmSlate AI acquisition brief parsed into reviewable constraints and preferences.">
+    <img src="../assets/screenshots/filmslate/acquisition-brief.webp" alt="FilmSlate AI acquisition brief parsed into reviewable constraints and preferences." width="1512" height="1100" loading="lazy" decoding="async">
+    <span class="enlarge-label"><span aria-hidden="true">↗</span> Enlarge</span>
+  </a>
+
+</figure><section class="case-section">
+<h2>Modeling and integration</h2>
+<div class="case-prose"><p>The team compared revenue models and selected a blend of 75% CatBoost and 25% histogram gradient boosting through four rolling-year validation folds. Saved model artifacts and feature checks supported batch scoring.</p><p>Financial scenarios considered theatrical, streaming, home entertainment, and licensing receipts, with discounting and sensitivity analysis. Independent enumeration checked optimization correctness, which is separate from forecast quality or investment performance.</p></div>
+</section>
+<section class="case-section">
+<h2>Results and limitations</h2>
+<div class="case-prose"><p>The application connects forecasts, assumptions, constraints, and recommendations so users can review how the selection was made.</p><div class="method-note"><h3>Historical evaluation</h3><p>Model overlap and full-corpus text-feature leakage remain, and metadata are not verified as information available at acquisition time. Reported historical evaluation is not established as a leakage-free prospective test. Model scores should not be read as expected real-world performance.</p></div><p>The film-underperformance indicator estimates the probability that global box office falls below twice production budget. It is not a probability of distributor loss. Acquisition ranges are scenario assumptions, not actual deal prices.</p></div>
+</section>
+</div><nav class="next-project wrap" aria-label="More projects"><a class="back-link" href="../index.html#projects">← All projects</a><a href="mlb-payroll.html">Next: MLB payroll and performance <span aria-hidden="true">→</span></a></nav>
+</main>
+<footer class="site-footer wrap">
+  <a class="wordmark" href="../index.html">Dylan Hira</a>
+  <small>© 2026 Dylan Hira</small>
+  <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+</footer>
+<dialog class="image-dialog" aria-labelledby="image-dialog-title">
+  <div class="dialog-toolbar">
+    <h2 id="image-dialog-title">Screenshot detail</h2>
+    <button class="dialog-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+  </div>
+  <div class="dialog-scroll" tabindex="0" role="region" aria-label="Full-size screenshot. Scroll to inspect.">
+    <p class="dialog-hint">Scroll to inspect the full image, or open the original below.</p>
+    <img alt="">
+    <p class="dialog-caption" hidden></p>
+    <a class="original-link">Open original image</a>
+  </div>
+</dialog>
+</body>
+</html>
