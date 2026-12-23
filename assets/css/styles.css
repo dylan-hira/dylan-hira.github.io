@@ -82,6 +82,8 @@ ul, ol { padding-left: 22px; }
 .sports-list h4 { font-size: 18px; margin-bottom: 7px; }
 .sports-list p { font-size: 15px; color: var(--muted); margin: 0; max-width: 680px; }
 .sports-list .text-link { white-space: nowrap; font-size: 14px; }
+.project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.sports-list .project-actions { flex: 0 0 auto; flex-direction: column; align-items: flex-start; gap: 4px; }
 .section-tint { background: #edeee5; border-block: 1px solid var(--line); padding-block: 38px; }
 .narrow-row { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
 .narrow-row p { font-size: 16px; }
@@ -102,8 +104,9 @@ ul, ol { padding-left: 22px; }
 .about-hero img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; border-radius: 2px 40px 2px 2px; }
 .page-nav { display: flex; gap: 10px 22px; flex-wrap: wrap; margin-top: 23px; }
 .page-nav a { font-size: 14px; }
-.about-content { max-width: 880px; }
-.background-copy { max-width: 750px; }
+.about-content p, .about-content dd, .about-content .experience-entry ul { max-width: 70ch; }
+.about-content section[id], .background-copy h3[id] { scroll-margin-top: 24px; }
+.background-copy { max-width: 70ch; }
 .background-copy h3 { font-size: 18px; margin-top: 24px; }
 .background-copy > :last-child { margin-bottom: 0; }
 .additional-title { margin-top: 32px; font-size: 20px; }
@@ -143,6 +146,9 @@ ul, ol { padding-left: 22px; }
 .case-prose > :first-child { margin-top: 0; }
 .case-prose > :last-child { margin-bottom: 0; }
 .screenshot { margin-block: 0 30px; }
+.workflow-section { row-gap: 24px; }
+.workflow-figure { grid-column: 1 / -1; width: 100%; max-width: 786px; margin: 0; }
+.workflow-figure .enlarge-label { position: static; display: block; width: fit-content; margin: 8px; }
 figcaption { margin-top: 12px; font-size: 13px; line-height: 1.6; color: var(--muted); }
 .method-list { margin: 0; }
 .method-list li { margin-top: 0; padding-left: 4px; }
@@ -221,6 +227,8 @@ body:has(dialog[open]) { overflow: hidden; }
   .project-copy .technologies { font-size: 14px; }
   .supporting-title { margin-top: 10px; }
   .sports-list article { display: block; padding-block: 18px; }
+  .sports-list .project-actions { margin-top: 9px; }
+  .sports-list .project-actions .text-link { margin-top: 0; }
   .sports-list .text-link { margin-top: 9px; }
   .narrow-row { grid-template-columns: 1fr; gap: 18px; }
   .section-tint { padding-block: 30px; }
