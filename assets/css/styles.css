@@ -104,6 +104,7 @@ ul, ol { padding-left: 22px; }
 .about-hero img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; border-radius: 2px 40px 2px 2px; }
 .page-nav { display: flex; gap: 10px 22px; flex-wrap: wrap; margin-top: 23px; }
 .page-nav a { font-size: 14px; }
+.about-content { width: 100%; max-width: none; }
 .about-content p, .about-content dd, .about-content .experience-entry ul { max-width: 70ch; }
 .about-content section[id], .background-copy h3[id] { scroll-margin-top: 24px; }
 .background-copy { max-width: 70ch; }
