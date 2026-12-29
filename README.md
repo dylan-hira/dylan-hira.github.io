@@ -18,7 +18,7 @@ Open http://127.0.0.1:8000. If the Windows Python alias does not work, this inst
 
 ## Edit
 
-- Edit public copy directly in `index.html`, `about.html`, and the four `projects/*.html` files. Keep ownership and evaluation qualifiers alongside the claims they qualify.
+- Edit public copy directly in `index.html`, `about.html`, and the five `projects/*.html` files. Keep ownership and evaluation qualifiers alongside the claims they qualify.
 - Shared design is in `assets/css/styles.css`; progressive enhancements are in `assets/js/main.js`. The 404 page is self-contained so it works at arbitrary missing paths.
 - Navigation and contact markup are static and repeated across pages. When changing contact values in `site-config.json`, also update the actual `mailto:` and LinkedIn links in the HTML. The URL tool only manages URL-dependent metadata.
 - Replace selected photos and screenshots in `assets/`. Update the corresponding HTML dimensions and alt text if a replacement differs. Keep screenshots complete, including attribution, source labels, and caveats. The full-image link and thumbnail must reference the same original.

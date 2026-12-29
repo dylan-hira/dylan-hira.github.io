@@ -43,13 +43,13 @@ def configure(value=None):
     html = not_found.read_text(encoding='utf-8')
     html = re.sub(r'(id="home-link" href=")[^"]*(")', lambda m: m[1] + escape(parsed.path.rstrip('/') + '/', quote=True) + m[2], html)
     not_found.write_text(html, encoding='utf-8')
-    routes = ['', 'about.html', 'projects/staymatch.html', 'projects/filmslate.html', 'projects/mlb-payroll.html', 'projects/nba-injuries.html']
+    routes = ['', 'about.html', 'projects/staymatch.html', 'projects/filmslate.html', 'projects/hm-pricing.html', 'projects/mlb-payroll.html', 'projects/nba-injuries.html']
     entries = ''.join(f'  <url><loc>{escape(url + "/" + route)}</loc></url>\n' for route in routes)
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + '</urlset>\n', encoding='utf-8')
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {url}/sitemap.xml\n', encoding='utf-8')
     config['site_url'] = url + '/'
     (ROOT / 'site-config.json').write_text(json.dumps(config, indent=2) + '\n', encoding='utf-8')
-    print('Configured six canonical pages, social metadata, sitemap, robots, and 404 recovery for', url + '/')
+    print('Configured seven canonical pages, social metadata, sitemap, robots, and 404 recovery for', url + '/')
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
